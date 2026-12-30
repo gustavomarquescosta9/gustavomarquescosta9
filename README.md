@@ -1,10 +1,6 @@
 <div align="center">
 
-# Gustavo Marques Costa
-
-Infraestrutura de TI · Suporte Técnico · Ji-Paraná, RO
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1500&color=808080&center=true&vCenter=true&width=420&lines=Oracle+Data+Center+Foundations;Redes+%7C+Windows+%7C+Suporte;MicroPython+%7C+MySQL" alt="Destaques"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=000000&fontColor=ffffff&height=200&text=Gustavo%20Marques%20Costa&fontSize=42&fontAlignY=42&desc=Infraestrutura%20de%20TI%20%7C%20Suporte%20T%C3%A9cnico&descSize=18&descAlignY=68" width="100%" alt="Gustavo Marques Costa, Infraestrutura de TI e Suporte Técnico"/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=flat-square&logoColor=white)](https://linkedin.com/in/gustavo-marques-446830344)
 [![Email](https://img.shields.io/badge/Email-000000?style=flat-square&logo=gmail&logoColor=white)](mailto:gustavomarquescosta9@gmail.com)
@@ -64,9 +60,6 @@ Técnico em Informática pelo IFRO (2026), em busca da primeira oportunidade em 
 
 </details>
 
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gustavomarquescosta9/gustavomarquescosta9/output/snake-dark.svg"/>
-  <img src="https://raw.githubusercontent.com/gustavomarquescosta9/gustavomarquescosta9/output/snake.svg" alt="Cobrinha das contribuições" width="100%"/>
-</picture>
-</div>
+<img src="datacenter.svg" width="100%" alt="Profissional trabalhando nos servidores de um data center"/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=000000&fontColor=ffffff&height=40" width="100%" alt=""/>
