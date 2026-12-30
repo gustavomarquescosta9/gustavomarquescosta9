@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" fill="none" stroke="#fff" stroke-width="2">
+<style>
+.l{fill:#fff;stroke:none;animation:b 1.4s infinite alternate}
+.m{animation-delay:-.5s}.n{animation-delay:-1s}
+@keyframes b{to{opacity:.1}}
+.a{transform-origin:770px 190px;animation:a .9s ease-in-out infinite alternate}
+@keyframes a{to{transform:rotate(-12deg)}}
+.f{stroke-dasharray:10 14;animation:f 1.2s linear infinite}
+@keyframes f{to{stroke-dashoffset:-48}}
+</style>
+<rect width="1200" height="360" fill="#000" stroke="none"/>
+<defs>
+<g id="u"><rect width="124" height="28"/><circle class="l" cx="16" cy="14" r="4"/><circle class="l m" cx="30" cy="14" r="4"/><circle class="l n" cx="44" cy="14" r="4"/><path d="M62 10h48M62 18h48"/></g>
+<g id="r"><rect width="140" height="260"/><use href="#u" x="8" y="10"/><use href="#u" x="8" y="45"/><use href="#u" x="8" y="80"/><use href="#u" x="8" y="115"/><use href="#u" x="8" y="150"/><use href="#u" x="8" y="185"/><use href="#u" x="8" y="220"/></g>
+</defs>
+<use href="#r" x="30" y="50"/>
+<use href="#r" x="220" y="50"/>
+<use href="#r" x="410" y="50"/>
+<use href="#r" x="840" y="50"/>
+<use href="#r" x="1030" y="50"/>
+<path class="f" d="M100 310v24H1100v-24M290 310v24M480 310v24M910 310v24"/>
+<g stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="755" cy="140" r="22" fill="#fff" stroke="none"/>
+<path d="M730 132q25-40 50 0z" fill="#fff"/>
+<path d="M755 178v75M755 253l-25 62M755 253l28 62"/>
+<path class="a" d="M762 190l40 25 48-20"/>
+<path d="M750 192l-20 45 30 18"/>
+</g>
+<path d="M690 315h200"/>
+</svg>
