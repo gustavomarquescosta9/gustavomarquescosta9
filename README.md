@@ -60,6 +60,6 @@ Técnico em Informática pelo IFRO (2026), em busca da primeira oportunidade em 
 
 </details>
 
-<img src="datacenter.svg" width="100%" alt="Profissional trabalhando nos servidores de um data center"/>
+<img src="datacenter.svg" width="100%" alt="Data center"/>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=000000&fontColor=ffffff&height=40" width="100%" alt=""/>
